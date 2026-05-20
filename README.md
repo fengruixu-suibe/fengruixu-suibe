@@ -7,8 +7,7 @@
 2. Git & GitHub（版本控制与协作）
 3. GitHub Copilot（AI 辅助开发）
 ## 📊 课程项目示例
-![问卷可视化示例](<img width="1386" height="730" alt="截屏2026-05-20 17 17 20" src="https://github.com/user-attachments/assets/05578281-b61c-46fc-9986-b05f700169dc" />
-)
+![问卷可视化示例](https://github.com/user-attachments/assets/05578281-b61c-46fc-9986-b05f700169dc)
 | 时间 | 身份 | 机构 |
 |---|---|---|
 | 2025–2027 | 研究生 | 上海对外经贸大学数字经济 |
